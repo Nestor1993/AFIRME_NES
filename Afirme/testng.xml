@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<listeners>
+		<listener class-name="NestorGonzalez.NestorGonzalez.Listeners"></listener>
+	</listeners>
+	<test thread-count="5" name="E2E Test">
+		<classes>
+			<class name="NestorGonzalez.NestorGonzalez.E2ETest" />
+			<class name="NestorGonzalez.NestorGonzalez.FullFlowTest" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_O" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_E" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_T" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_I" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_D" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_GreyList" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_Invalid" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_FT" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_866" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_RecentlyOpen" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_ABA" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Sender_EUR" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_CLABE" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_BlackList" />
+			<class name="NestorGonzalez.NestorGonzalez.Direct_Account_Sender" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

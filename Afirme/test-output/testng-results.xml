@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-19T17:58:20 COT" name="Suite" finished-at="2025-08-19T18:03:43 COT" duration-ms="322639">
+    <groups>
+    </groups>
+    <test started-at="2025-08-19T17:58:20 COT" name="E2E Test" finished-at="2025-08-19T18:03:43 COT" duration-ms="322639">
+      <class name="NestorGonzalez.NestorGonzalez.Direct_Account_RecentlyOpen">
+        <test-method signature="recenltyOpen()[pri:0, instance:NestorGonzalez.NestorGonzalez.Direct_Account_RecentlyOpen@39a2bb97]" started-at="2025-08-19T18:02:51 COT" name="recenltyOpen" finished-at="2025-08-19T18:03:43 COT" duration-ms="52148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recenltyOpen -->
+      </class> <!-- NestorGonzalez.NestorGonzalez.Direct_Account_RecentlyOpen -->
+      <class name="NestorGonzalez.NestorGonzalez.Direct_Account_T">
+        <test-method signature="NoDebitsAccount()[pri:0, instance:NestorGonzalez.NestorGonzalez.Direct_Account_T@13330ac6]" started-at="2025-08-19T18:01:25 COT" name="NoDebitsAccount" finished-at="2025-08-19T18:02:08 COT" duration-ms="42759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NoDebitsAccount -->
+      </class> <!-- NestorGonzalez.NestorGonzalez.Direct_Account_T -->
+      <class name="NestorGonzalez.NestorGonzalez.FullFlowTest">
+        <test-method signature="closedAccount()[pri:0, instance:NestorGonzalez.NestorGonzalez.FullFlowTest@7749bf93]" started-at="2025-08-19T18:00:36 COT" name="closedAccount" finished-at="2025-08-19T18:01:25 COT" duration-ms="48469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closedAccount -->
+      </class> <!-- NestorGonzalez.NestorGonzalez.FullFlowTest -->
+      <class name="NestorGonzalez.NestorGonzalez.E2ETest">
+        <test-method signature="beneNameNew()[pri:0, instance:NestorGonzalez.NestorGonzalez.E2ETest@76a2ddf3]" started-at="2025-08-19T17:58:20 COT" name="beneNameNew" finished-at="2025-08-19T18:00:36 COT" duration-ms="135417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beneNameNew -->
+      </class> <!-- NestorGonzalez.NestorGonzalez.E2ETest -->
+      <class name="NestorGonzalez.NestorGonzalez.Direct_Account_Invalid">
+        <test-method signature="InvalidAccount()[pri:0, instance:NestorGonzalez.NestorGonzalez.Direct_Account_Invalid@539d019]" started-at="2025-08-19T18:02:08 COT" name="InvalidAccount" finished-at="2025-08-19T18:02:50 COT" duration-ms="41705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InvalidAccount -->
+      </class> <!-- NestorGonzalez.NestorGonzalez.Direct_Account_Invalid -->
+    </test> <!-- E2E Test -->
+  </suite> <!-- Suite -->
+</testng-results>
